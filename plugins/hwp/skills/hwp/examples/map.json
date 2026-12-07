@@ -1,0 +1,12 @@
+{
+  "fields": {
+    "기업명": "Example Co."
+  },
+  "text": {
+    "@@COMPANY@@": "Example Co.",
+    "@@DATE@@": "2026-12-06"
+  },
+  "images": {
+    "@@FIG1@@": { "path": "C:\\path\\to\\figure1.png", "width": 120 }
+  }
+}

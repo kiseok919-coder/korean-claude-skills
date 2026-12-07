@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "korean-claude-skills",
+  "description": "Claude Code skills for Korean schools, teachers and public documents. 한국 학교·교사·공문서를 위한 클로드 코드 스킬 모음.",
+  "owner": { "name": "Hoozit", "url": "https://github.com/kiseok919-coder" },
+  "plugins": [
+    {
+      "name": "hwp",
+      "description": "Drive the real installed Hancom Hangul (Windows COM) to render pages, compare before/after, convert HWP/HWPX/HML, export PDF and fill forms. 진짜 한글 프로그램으로 쪽 그림·전후 비교판·형식 변환·PDF·양식 채우기.",
+      "category": "documents",
+      "source": "./plugins/hwp",
+      "homepage": "https://github.com/kiseok919-coder/hwp-automation"
+    }
+  ]
+}

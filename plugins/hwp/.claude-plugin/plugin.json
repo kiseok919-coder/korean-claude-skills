@@ -1,0 +1,10 @@
+{
+  "name": "hwp",
+  "description": "Render, compare, convert, export PDF and fill Hangul (HWP/HWPX/HML) documents with the real installed Hancom Hangul on Windows.",
+  "version": "2.0.0",
+  "author": { "name": "Hoozit", "url": "https://github.com/kiseok919-coder" },
+  "homepage": "https://github.com/kiseok919-coder/hwp-automation",
+  "repository": "https://github.com/kiseok919-coder/korean-claude-skills",
+  "license": "MIT",
+  "keywords": ["hwp", "hwpx", "hangul", "hancom", "korean", "windows", "com"]
+}
